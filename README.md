@@ -521,4 +521,3 @@ If you want, next I can:
 - Add **diagrams**
 - Or tailor it for **GitHub / portfolio presentation**
 
-Just tell me.
