@@ -258,5 +258,3 @@ If you want next, I can:
 - add a short **architecture diagram**
 - generate test cases for each role
 - convert this into a README-ready version
-
-Just tell me the next step.
